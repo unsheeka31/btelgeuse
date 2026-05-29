@@ -2,7 +2,6 @@
 # 💫 About Me:
  Hey there, I'm Anshika Kotnala<br>— an AI anthusist who turns caffeine into clean code and late-night ideas into production-ready products.<br><br><br>- 🎓 Currently a student diving deep into **Artificial Intelligence**<br>- 🌱 Learning → `Deep Learning` · `LLM Fine-tuning` · `Python for Data Science`<br>- 💬 Ask me about → `ML basics` · `Getting started in AI` · `Python & NumPy`<br>- ⚡ Fun fact → I trained my first ML model before I could explain what a gradient was 😄<br>- 🎯 Goal → Build intelligent systems that actually solve real-world problems<br>
 
-
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_unsheeka) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/anshika-kotnala-068288381?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/livin'_ig) 
 
